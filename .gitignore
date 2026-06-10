@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+models/
+*.pkl
+
+data/raw/
+data/emails.csv
+
+.vscode/
+.DS_Store
