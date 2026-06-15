@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# Email Spam Classification using NLP and Machine Learning
+#  Email Spam Classification using NLP and Machine Learning
 
 ## Overview
 
